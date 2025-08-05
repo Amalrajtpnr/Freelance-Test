@@ -9,8 +9,8 @@
 
 header{
     color: Black;
-    background: white;
-    background-image: url('../../images/header.jpg');
+    background: rgb(236, 231, 231);
+    background-image: url('../../images/building2.jpg');
     height: 80vh;
     max-height: 800px;
     display: flex;
@@ -55,7 +55,7 @@ header a{
 
 @media (min-width: 48em) {
   header {
-    background-image: url('../../images/header.jpg');
+    background-image: url('../../images/building2.jpg');
     background-size: cover;
     height: 90vh;
   }

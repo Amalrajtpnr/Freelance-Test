@@ -8,10 +8,10 @@ const MenuBar = () => {
         <nav className="header">
             <div className="nav-wrapper">
                 <a className="logo" href='/'>
-                    <svg width="30" height="35" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="15" cy="20" r="10" stroke="#006EFF"/>
-                        <circle cx="15" cy="20" r="6" stroke="#006EFF" strokeWidth="3"/>
-                    </svg>                 
+                <svg width="30" height="35" viewBox="0 0 30 18" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="15,5 25,15 15,25 5,15" fill="#006EFF" stroke="#006EFF" strokeWidth="2"/>
+</svg>
+
                     RoyalCity
                     </a>
                 <input className="menu-btn" type="checkbox" id="menu-btn"/>
